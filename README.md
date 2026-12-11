@@ -1,12 +1,20 @@
 # Blinkit_Project
 Recommended Structure and Order
+
 1. Project Title / Headline
+
 🛒 Blinkit Analytics: Grocery Sales Performance Dashboard
+
 An interactive Power BI dashboard built to explore Blinkit grocery sales across outlets, locations and product categories, focusing on sales drivers, outlet performance, product mix and customer ratings.
+
 2. Short Description / Purpose
+
 The Blinkit Analytics Dashboard is a clean and interactive Power BI report designed to help users analyse 7,978 item records across 10 outlets and 1,559 unique items. It highlights key metrics like total sales, average sales, number of items and average rating, broken down by item type, fat content, outlet size, location tier, outlet type and establishment year. This tool is intended for retail analysts, category managers, operations teams and business strategists who want to understand what drives sales across Blinkit outlets.
+
 3. Tech Stack
+
 The dashboard was built using the following tools and technologies:
+
 📊 Power BI Desktop – Main data visualization platform used for report creation.
 📁 Power Query – Data transformation and cleaning layer for loading, typing and filtering the data.
 🧠 DAX (Data Analysis Expressions) – Used for calculated measures: Total Sales, Avg Sales, No of Items, Avg Rating.
@@ -14,8 +22,11 @@ The dashboard was built using the following tools and technologies:
 📗 Microsoft Excel – Source file (Blinkit Grocery Data.xlsx).
 📁 File Format – .pbix for development.
 4. Data Source
+
 Source: Blinkit Grocery Data (Excel workbook, sheet: Blinkit Grocery Data).
+
 Data on 8,523 raw item records, of which 7,978 are used after cleaning (filtered to Low Fat and Regular fat content). The table has 12 columns:
+
 Group	Columns
 Item	Item Identifier, Item Type, Item Fat Content, Item Weight, Item Visibility
 Outlet	Outlet Identifier, Outlet Establishment Year, Outlet Size, Outlet Location Type, Outlet Type
@@ -28,15 +39,20 @@ Performance	Sales, Rating
 🎨 Custom Blinkit-themed design in yellow and green with a side navigation panel
 The best dashboard explanation format
 🔹 Business Problem
+
 Blinkit sells thousands of grocery items through outlets that differ in size, type and location, yet decision-makers lack a single view of what is working and what is not.
+
 Key questions such as:
+
 Which item categories generate the most revenue?
 Do Low Fat or Regular products sell better?
 Which outlet types, sizes and location tiers perform best?
 Are customer ratings consistent across outlets?
 Is higher item visibility translating into more sales?
 🔹 Goal of the Dashboard
+
 To give business users a single, filterable view of sales performance so they can quickly spot top and weak segments and make better decisions on stocking, outlet expansion and product focus.
+
 🔹 Walk-through of Key Visuals (briefly!)
 Visual	What it shows
 KPI Card	Total Sales 1.13M, Avg Sales 141.24, 7,978 items, Avg Rating 3.93
@@ -57,5 +73,7 @@ Slicers	Filter the full dashboard by location, size or item type
 ⭐ Ratings are stable at about 3.9 across outlet types, showing consistent customer satisfaction with room to improve.
 👁️ Grocery Stores have the highest item visibility (about 10.5% vs about 6%) but the lowest sales, so merchandising there needs review.
 📅 Outlets established in 2018 stand out at about 192K, driven by more item records (1,368), not higher sales per item.
+
 6. Screenshots / Demos
+ 
 Show what the dashboard looks like.-(https://github.com/abhishekydv-ins/Blinkit_Project/blob/main/Blinkit_Dashboard.png)
