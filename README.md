@@ -57,3 +57,5 @@ Slicers	Filter the full dashboard by location, size or item type
 ⭐ Ratings are stable at about 3.9 across outlet types, showing consistent customer satisfaction with room to improve.
 👁️ Grocery Stores have the highest item visibility (about 10.5% vs about 6%) but the lowest sales, so merchandising there needs review.
 📅 Outlets established in 2018 stand out at about 192K, driven by more item records (1,368), not higher sales per item.
+6. Screenshots / Demos
+Show what the dashboard looks like.-(https://github.com/abhishekydv-ins/Blinkit_Project/blob/main/Blinkit_Dashboard.png)
